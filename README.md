@@ -52,8 +52,17 @@ GitHub: [HubertRonald](https://github.com/HubertRonald)
 
 ## License
 
-This repository uses the MIT License for the source code of the GitHub Pages site, unless otherwise noted.
+## License and third-party materials
 
-Personal branding, personal written content, project names, logos, screenshots, third-party assets, datasets, external project documentation, and generated artifacts may be subject to separate rights or licenses.
+Original Liasoft site customizations, copy, and project-specific source files authored
+by Hubert Ronald are released under the MIT License.
 
 See [LICENSE](./LICENSE) for details.
+
+This repository also includes generated static website files and frontend assets created
+with or derived from third-party tools and libraries, including Mobirise, Bootstrap,
+icon fonts, and related plugins. Those third-party components remain subject to their
+own licenses and terms.
+
+Playable game builds and heavy or licensed game assets are not included in this
+repository. Playable versions are hosted externally on itch.io when available.
